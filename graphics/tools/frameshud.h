@@ -6,7 +6,7 @@
 class FramesHUD
 {
  public:
-        FramesHUD();
+	FramesHUD();
 	bool loadFont(const char *filename);
 	void setColor(const rgba &color);
 	void setDisplayTime(float time);
