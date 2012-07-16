@@ -8,8 +8,8 @@ namespace Guy {
 class SDLScreen : public Screen
 {
 public:
-	 SDLScreen();
-	~SDLScreen();
+	SDLScreen();
+	virtual ~SDLScreen();
 
 	bool preinit();
 	bool init();
@@ -30,9 +30,6 @@ public:
 
 protected:
 	void initGL();
-
-	//STATIC
-	static int  compareModes(const void *a, const void *b);
 
 	//ATRIBS
 	SDL_Surface* m_screen;

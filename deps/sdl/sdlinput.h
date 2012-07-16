@@ -2,8 +2,6 @@
 
 #include "input/input.h"
 
-#include <vector>
-#include <set>
 #include <SDL/SDL.h>
 
 namespace Guy {
@@ -12,7 +10,7 @@ class SDLInput : public Input
 {
 public:
 	SDLInput();
-	~SDLInput();
+	virtual ~SDLInput();
 
 	void pollEvents();
 	void waitEvent();
